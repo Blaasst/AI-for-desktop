@@ -1,0 +1,28 @@
+# --- Environnement virtuel & Python ---
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# --- Secrets & Clés API (CRITIQUE) ---
+.env
+credentials.json
+token.json
+*.pem
+*.key
+
+# --- Données locales & Sandbox ---
+sandbox/*
+!sandbox/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# --- Éditeurs & OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
